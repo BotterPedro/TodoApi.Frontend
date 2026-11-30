@@ -46,7 +46,7 @@ A aplicação abre em `https://localhost:XXXX`.
 
 ## 📦 Deploy
 
-Hospedado gratuitamente no **Cloudflare Pages**, com build automático a cada push na branch `main`.
+Hospedado gratuitamente no **GitHub Pages**, com build e deploy automáticos via **GitHub Actions** a cada push na branch `main` (veja `.github/workflows/deploy.yml`).
 
 ## 📄 Licença
 
